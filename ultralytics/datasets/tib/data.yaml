@@ -1,0 +1,9 @@
+path: /root/autodl-tmp/ultralytics/datasets/tib
+train: train/images
+val: valid/images
+test: test/images
+
+nc : 1
+# Classes
+names:
+  0: uav
